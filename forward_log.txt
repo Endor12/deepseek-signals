@@ -2021,3 +2021,89 @@
 2026-11-22 22:54:17  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
 2026-11-22 22:54:17  INFO  Fertig.
 
+2026-11-29 23:22:53  INFO  ============================================================
+2026-11-29 23:22:53  INFO  Forward Signal Logger  |  Modell: deepseek-v4-flash
+2026-11-29 23:22:53  INFO  ============================================================
+2026-11-29 23:22:53  INFO  API-Key aus Umgebungsvariable DEEPSEEK_API_KEY geladen.
+2026-11-29 23:22:53  INFO  Lade Kursdaten für 487 Ticker (Periode: 4mo) …
+2026-11-29 23:22:57  INFO    Chunk 1/20 → 25 valide Aktien bisher
+2026-11-29 23:23:02  INFO    Chunk 2/20 → 49 valide Aktien bisher
+2026-11-29 23:23:04  ERROR  $BK: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:23:04  ERROR  
+1 Failed download:
+2026-11-29 23:23:04  ERROR  ['BK']: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:23:06  INFO    Chunk 3/20 → 73 valide Aktien bisher
+2026-11-29 23:23:11  INFO    Chunk 4/20 → 98 valide Aktien bisher
+2026-11-29 23:23:15  ERROR  $CTRA: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:23:15  ERROR  
+1 Failed download:
+2026-11-29 23:23:15  ERROR  ['CTRA']: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:23:16  INFO    Chunk 5/20 → 122 valide Aktien bisher
+2026-11-29 23:23:21  INFO    Chunk 6/20 → 146 valide Aktien bisher
+2026-11-29 23:23:26  INFO    Chunk 7/20 → 170 valide Aktien bisher
+2026-11-29 23:23:31  INFO    Chunk 8/20 → 195 valide Aktien bisher
+2026-11-29 23:23:35  ERROR  $HOLX: No data found, symbol may be delisted
+2026-11-29 23:23:35  ERROR  
+1 Failed download:
+2026-11-29 23:23:35  ERROR  ['HOLX']: No data found, symbol may be delisted
+2026-11-29 23:23:36  INFO    Chunk 9/20 → 219 valide Aktien bisher
+2026-11-29 23:23:41  INFO    Chunk 10/20 → 244 valide Aktien bisher
+2026-11-29 23:23:46  INFO    Chunk 11/20 → 268 valide Aktien bisher
+2026-11-29 23:23:51  INFO    Chunk 12/20 → 293 valide Aktien bisher
+2026-11-29 23:23:55  INFO    Chunk 13/20 → 318 valide Aktien bisher
+2026-11-29 23:24:00  INFO    Chunk 14/20 → 343 valide Aktien bisher
+2026-11-29 23:24:04  INFO    Chunk 15/20 → 368 valide Aktien bisher
+2026-11-29 23:24:10  INFO    Chunk 16/20 → 393 valide Aktien bisher
+2026-11-29 23:24:14  INFO    Chunk 17/20 → 418 valide Aktien bisher
+2026-11-29 23:24:21  INFO    Chunk 18/20 → 443 valide Aktien bisher
+2026-11-29 23:24:25  INFO    Chunk 19/20 → 467 valide Aktien bisher
+2026-11-29 23:24:27  ERROR  $JNPR: No data found, symbol may be delisted
+2026-11-29 23:24:27  ERROR  
+1 Failed download:
+2026-11-29 23:24:27  ERROR  ['JNPR']: No data found, symbol may be delisted
+2026-11-29 23:24:28  ERROR  $HES: No data found, symbol may be delisted
+2026-11-29 23:24:28  ERROR  
+1 Failed download:
+2026-11-29 23:24:28  ERROR  ['HES']: No data found, symbol may be delisted
+2026-11-29 23:24:28  ERROR  $WBA: No data found, symbol may be delisted
+2026-11-29 23:24:28  ERROR  
+1 Failed download:
+2026-11-29 23:24:28  ERROR  ['WBA']: No data found, symbol may be delisted
+2026-11-29 23:24:29  ERROR  $K: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:24:29  ERROR  
+1 Failed download:
+2026-11-29 23:24:29  ERROR  ['K']: possibly delisted; no price data found  (period=4mo)
+2026-11-29 23:24:29  ERROR  $DAY: No data found, symbol may be delisted
+2026-11-29 23:24:29  ERROR  
+1 Failed download:
+2026-11-29 23:24:29  ERROR  ['DAY']: No data found, symbol may be delisted
+2026-11-29 23:24:29  INFO    Chunk 20/20 → 473 valide Aktien bisher
+2026-11-29 23:24:29  INFO  Kursdaten vollständig: 473 Aktien valide.
+2026-11-29 23:24:29  INFO  Snapshot: 473 Aktien | SPY: $728.32
+2026-11-29 23:24:29  INFO  API-Call → deepseek-v4-flash …
+2026-11-29 23:24:30  INFO  HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-11-29 23:24:40  INFO  Signale: 10 Aktionen | Konfidenz: 78% | Momentum leadership is broad across consumer and select growth names, so deploy into strong 20-day trend names while ret
+2026-11-29 23:24:40  INFO    BUY   CHTR    $153.87  — Strong 20d momentum +41.2%, above EMA50, RSI 71 still below overbought.
+2026-11-29 23:24:40  INFO    BUY   IDXX    $719.23  — 20d momentum +24.9%, EMA50 support positive, RSI 68 constructive.
+2026-11-29 23:24:40  INFO    BUY   CSGP    $34.92  — 20d momentum +24.1%, above EMA50, RSI 64 with strong volume.
+2026-11-29 23:24:40  INFO    BUY   MGM     $35.29  — 20d momentum +22.4%, EMA50 positive, RSI 67 not overbought.
+2026-11-29 23:24:40  INFO    BUY   EPAM    $163.83  — 20d momentum +21.6%, above EMA50, RSI 65 with solid volume.
+2026-11-29 23:24:40  INFO    BUY   REGN    $992.14  — 20d momentum +21.3%, EMA50 positive, RSI 69 within range.
+2026-11-29 23:24:40  INFO    BUY   WYNN    $89.39  — 20d momentum +20.8%, above EMA50, RSI 65 supportive.
+2026-11-29 23:24:40  INFO    BUY   TSCO    $40.01  — 20d momentum +19.6%, EMA50 positive, RSI 69 acceptable.
+2026-11-29 23:24:40  INFO    BUY   CMG     $37.32  — 20d momentum +19.3%, above EMA50, RSI 65 not extended.
+2026-11-29 23:24:40  INFO    BUY   TTWO    $230.22  — 20d momentum +19.0%, EMA50 positive, RSI 61 with healthy volume.
+2026-11-29 23:24:40  INFO  Signal gespeichert → forward_signals.json (gesamt: 23 Einträge)
+2026-11-29 23:24:40  INFO  Wende Signal vom 2026-11-29 auf portfolio_state.json an …
+2026-11-29 23:24:40  INFO    SKIP BUY CHTR: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY IDXX: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY CSGP: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY MGM: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY EPAM: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY REGN: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY WYNN: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY TSCO: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO    SKIP BUY TTWO: nicht genug Cash ($1,232 verfügbar)
+2026-11-29 23:24:40  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
+2026-11-29 23:24:40  INFO  Fertig.
+

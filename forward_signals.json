@@ -2609,6 +2609,100 @@
         "TSCO": 38.44,
         "CPB": 23.78
       }
+    },
+    {
+      "date": "2026-11-29",
+      "generated_at_utc": "2026-11-29 23:22 UTC",
+      "spy_price": 728.3200073242188,
+      "universe_size": 473,
+      "model": "deepseek-v4-flash",
+      "confidence": 78,
+      "overall_rationale": "Momentum leadership is broad across consumer and select growth names, so deploy into strong 20-day trend names while retaining 20% cash.",
+      "cash_reserve": 20,
+      "actions": [
+        {
+          "ticker": "CHTR",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strong 20d momentum +41.2%, above EMA50, RSI 71 still below overbought.",
+          "price": 153.87
+        },
+        {
+          "ticker": "IDXX",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +24.9%, EMA50 support positive, RSI 68 constructive.",
+          "price": 719.23
+        },
+        {
+          "ticker": "CSGP",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +24.1%, above EMA50, RSI 64 with strong volume.",
+          "price": 34.92
+        },
+        {
+          "ticker": "MGM",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +22.4%, EMA50 positive, RSI 67 not overbought.",
+          "price": 35.29
+        },
+        {
+          "ticker": "EPAM",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +21.6%, above EMA50, RSI 65 with solid volume.",
+          "price": 163.83
+        },
+        {
+          "ticker": "REGN",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +21.3%, EMA50 positive, RSI 69 within range.",
+          "price": 992.14
+        },
+        {
+          "ticker": "WYNN",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +20.8%, above EMA50, RSI 65 supportive.",
+          "price": 89.39
+        },
+        {
+          "ticker": "TSCO",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +19.6%, EMA50 positive, RSI 69 acceptable.",
+          "price": 40.01
+        },
+        {
+          "ticker": "CMG",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +19.3%, above EMA50, RSI 65 not extended.",
+          "price": 37.32
+        },
+        {
+          "ticker": "TTWO",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +19.0%, EMA50 positive, RSI 61 with healthy volume.",
+          "price": 230.22
+        }
+      ],
+      "prices_snapshot": {
+        "CHTR": 153.87,
+        "IDXX": 719.23,
+        "CSGP": 34.92,
+        "MGM": 35.29,
+        "EPAM": 163.83,
+        "REGN": 992.14,
+        "WYNN": 89.39,
+        "TSCO": 40.01,
+        "CMG": 37.32,
+        "TTWO": 230.22
+      }
     }
   ]
 }
