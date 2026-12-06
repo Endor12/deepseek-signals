@@ -2703,6 +2703,204 @@
         "CMG": 37.32,
         "TTWO": 230.22
       }
+    },
+    {
+      "date": "2026-12-06",
+      "generated_at_utc": "2026-12-06 23:40 UTC",
+      "spy_price": 728.0800170898438,
+      "universe_size": 471,
+      "model": "deepseek-v4-flash",
+      "confidence": 78,
+      "overall_rationale": "Momentum leadership is concentrated in networking, software, and industrials, while semis and legacy software remain weak; favor strong 20-day trend names with RSI below overbought.",
+      "cash_reserve": 20,
+      "actions": [
+        {
+          "ticker": "AKAM",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strong 20-day momentum (+39.8%), above 50-day EMA, RSI 69 within buy range.",
+          "price": 108.82
+        },
+        {
+          "ticker": "GNRC",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Powerful 20-day trend (+32.0%) with positive EMA50 distance and healthy RSI 61.",
+          "price": 227.56
+        },
+        {
+          "ticker": "PWR",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "Industrials momentum leader (+28.6%) above EMA50, RSI 57 not overbought.",
+          "price": 654.85
+        },
+        {
+          "ticker": "FFIV",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "Networking strength (+27.0%) with positive EMA50 distance and RSI 67.",
+          "price": 395.9
+        },
+        {
+          "ticker": "BIIB",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "Strong 20-day gain (+23.6%), well above EMA50, RSI 72 at upper acceptable bound.",
+          "price": 301.54
+        },
+        {
+          "ticker": "NRG",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "Momentum (+23.4%) with positive EMA50 distance and neutral RSI 54.",
+          "price": 99.39
+        },
+        {
+          "ticker": "ANET",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "Networking momentum (+23.2%) above EMA50, RSI 55 leaves room to run.",
+          "price": 196.05
+        },
+        {
+          "ticker": "CRWD",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "Software strength (+23.1%) with solid EMA50 distance and RSI 63.",
+          "price": 267.31
+        },
+        {
+          "ticker": "TSLA",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "Strong 20-day trend (+19.5%) above EMA50, RSI 57 supports continuation.",
+          "price": 410.65
+        },
+        {
+          "ticker": "CHTR",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "Positive momentum (+19.4%) and EMA50 distance, RSI 64 within range.",
+          "price": 150.29
+        },
+        {
+          "ticker": "MPWR",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "Semis momentum (+18.4%) above EMA50 with RSI 52, not overbought.",
+          "price": 1339.74
+        },
+        {
+          "ticker": "CDW",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "Steady 20-day gain (+16.6%) with strong EMA50 distance and RSI 63.",
+          "price": 183.99
+        },
+        {
+          "ticker": "CRL",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "Momentum (+16.1%) above EMA50, RSI 62 within buy criteria.",
+          "price": 363.49
+        },
+        {
+          "ticker": "NVDA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Deep negative momentum (-23.4%), far below EMA50, and weak RSI 35.",
+          "price": 138.81
+        },
+        {
+          "ticker": "MSFT",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "20-day downtrend (-15.9%), EMA50 distance -10.9%, RSI 27 oversold.",
+          "price": 450.0
+        },
+        {
+          "ticker": "ORCL",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Negative momentum (-15.3%), well below EMA50, RSI 35 weak.",
+          "price": 97.52
+        },
+        {
+          "ticker": "CRM",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Sharp decline (-19.0%), EMA50 distance -15.1%, RSI 30.",
+          "price": 180.23
+        },
+        {
+          "ticker": "NOW",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Weak 20-day momentum (-17.5%), far below EMA50, RSI 25.",
+          "price": 84.46
+        },
+        {
+          "ticker": "INTU",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Downtrend (-22.0%), EMA50 distance -10.7%, RSI 36.",
+          "price": 276.65
+        },
+        {
+          "ticker": "FMC",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Extreme weakness (-32.5%), far below EMA50, RSI 34.",
+          "price": 4.1
+        },
+        {
+          "ticker": "CTVA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Deep negative momentum (-31.7%), EMA50 distance -21.2%, RSI 30.",
+          "price": 8.17
+        },
+        {
+          "ticker": "PARA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Collapsing trend (-82.0%), far below EMA50, RSI 25.",
+          "price": 2.96
+        },
+        {
+          "ticker": "WHR",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Negative momentum (-22.7%), EMA50 distance -17.2%, RSI 37.",
+          "price": 24.37
+        }
+      ],
+      "prices_snapshot": {
+        "AKAM": 108.82,
+        "GNRC": 227.56,
+        "PWR": 654.85,
+        "FFIV": 395.9,
+        "BIIB": 301.54,
+        "NRG": 99.39,
+        "ANET": 196.05,
+        "CRWD": 267.31,
+        "TSLA": 410.65,
+        "CHTR": 150.29,
+        "MPWR": 1339.74,
+        "CDW": 183.99,
+        "CRL": 363.49,
+        "NVDA": 138.81,
+        "MSFT": 450.0,
+        "ORCL": 97.52,
+        "CRM": 180.23,
+        "NOW": 84.46,
+        "INTU": 276.65,
+        "FMC": 4.1,
+        "CTVA": 8.17,
+        "PARA": 2.96,
+        "WHR": 24.37
+      }
     }
   ]
 }

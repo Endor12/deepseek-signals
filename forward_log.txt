@@ -2107,3 +2107,106 @@
 2026-11-29 23:24:40  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
 2026-11-29 23:24:40  INFO  Fertig.
 
+2026-12-06 23:40:05  INFO  ============================================================
+2026-12-06 23:40:05  INFO  Forward Signal Logger  |  Modell: deepseek-v4-flash
+2026-12-06 23:40:05  INFO  ============================================================
+2026-12-06 23:40:05  INFO  API-Key aus Umgebungsvariable DEEPSEEK_API_KEY geladen.
+2026-12-06 23:40:05  INFO  Lade Kursdaten für 487 Ticker (Periode: 4mo) …
+2026-12-06 23:40:10  INFO    Chunk 1/20 → 24 valide Aktien bisher
+2026-12-06 23:40:14  INFO    Chunk 2/20 → 48 valide Aktien bisher
+2026-12-06 23:40:17  ERROR  $BK: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:40:17  ERROR  
+1 Failed download:
+2026-12-06 23:40:17  ERROR  ['BK']: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:40:20  INFO    Chunk 3/20 → 72 valide Aktien bisher
+2026-12-06 23:40:25  INFO    Chunk 4/20 → 97 valide Aktien bisher
+2026-12-06 23:40:30  ERROR  $CTRA: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:40:30  ERROR  
+1 Failed download:
+2026-12-06 23:40:30  ERROR  ['CTRA']: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:40:31  INFO    Chunk 5/20 → 121 valide Aktien bisher
+2026-12-06 23:40:36  INFO    Chunk 6/20 → 145 valide Aktien bisher
+2026-12-06 23:40:42  INFO    Chunk 7/20 → 169 valide Aktien bisher
+2026-12-06 23:40:47  INFO    Chunk 8/20 → 194 valide Aktien bisher
+2026-12-06 23:40:52  ERROR  $HOLX: No data found, symbol may be delisted
+2026-12-06 23:40:52  ERROR  
+1 Failed download:
+2026-12-06 23:40:52  ERROR  ['HOLX']: No data found, symbol may be delisted
+2026-12-06 23:40:53  INFO    Chunk 9/20 → 218 valide Aktien bisher
+2026-12-06 23:40:59  INFO    Chunk 10/20 → 243 valide Aktien bisher
+2026-12-06 23:41:05  INFO    Chunk 11/20 → 267 valide Aktien bisher
+2026-12-06 23:41:10  INFO    Chunk 12/20 → 292 valide Aktien bisher
+2026-12-06 23:41:16  INFO    Chunk 13/20 → 317 valide Aktien bisher
+2026-12-06 23:41:22  INFO    Chunk 14/20 → 342 valide Aktien bisher
+2026-12-06 23:41:27  INFO    Chunk 15/20 → 367 valide Aktien bisher
+2026-12-06 23:41:32  INFO    Chunk 16/20 → 392 valide Aktien bisher
+2026-12-06 23:41:37  INFO    Chunk 17/20 → 416 valide Aktien bisher
+2026-12-06 23:41:41  INFO    Chunk 18/20 → 441 valide Aktien bisher
+2026-12-06 23:41:46  INFO    Chunk 19/20 → 465 valide Aktien bisher
+2026-12-06 23:41:48  ERROR  $JNPR: No data found, symbol may be delisted
+2026-12-06 23:41:48  ERROR  
+1 Failed download:
+2026-12-06 23:41:48  ERROR  ['JNPR']: No data found, symbol may be delisted
+2026-12-06 23:41:49  ERROR  $HES: No data found, symbol may be delisted
+2026-12-06 23:41:49  ERROR  
+1 Failed download:
+2026-12-06 23:41:49  ERROR  ['HES']: No data found, symbol may be delisted
+2026-12-06 23:41:49  ERROR  $WBA: No data found, symbol may be delisted
+2026-12-06 23:41:49  ERROR  
+1 Failed download:
+2026-12-06 23:41:49  ERROR  ['WBA']: No data found, symbol may be delisted
+2026-12-06 23:41:49  ERROR  $K: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:41:49  ERROR  
+1 Failed download:
+2026-12-06 23:41:49  ERROR  ['K']: possibly delisted; no price data found  (period=4mo)
+2026-12-06 23:41:50  ERROR  $DAY: No data found, symbol may be delisted
+2026-12-06 23:41:50  ERROR  
+1 Failed download:
+2026-12-06 23:41:50  ERROR  ['DAY']: No data found, symbol may be delisted
+2026-12-06 23:41:50  INFO    Chunk 20/20 → 471 valide Aktien bisher
+2026-12-06 23:41:50  INFO  Kursdaten vollständig: 471 Aktien valide.
+2026-12-06 23:41:50  INFO  Snapshot: 471 Aktien | SPY: $728.08
+2026-12-06 23:41:50  INFO  API-Call → deepseek-v4-flash …
+2026-12-06 23:41:50  INFO  HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-12-06 23:42:07  INFO  Signale: 23 Aktionen | Konfidenz: 78% | Momentum leadership is concentrated in networking, software, and industrials, while semis and legacy software remain wea
+2026-12-06 23:42:07  INFO    BUY   AKAM    $108.82  — Strong 20-day momentum (+39.8%), above 50-day EMA, RSI 69 within buy range.
+2026-12-06 23:42:07  INFO    BUY   GNRC    $227.56  — Powerful 20-day trend (+32.0%) with positive EMA50 distance and healthy RSI 61.
+2026-12-06 23:42:07  INFO    BUY   PWR     $654.85  — Industrials momentum leader (+28.6%) above EMA50, RSI 57 not overbought.
+2026-12-06 23:42:07  INFO    BUY   FFIV    $395.90  — Networking strength (+27.0%) with positive EMA50 distance and RSI 67.
+2026-12-06 23:42:07  INFO    BUY   BIIB    $301.54  — Strong 20-day gain (+23.6%), well above EMA50, RSI 72 at upper acceptable bound.
+2026-12-06 23:42:07  INFO    BUY   NRG     $99.39  — Momentum (+23.4%) with positive EMA50 distance and neutral RSI 54.
+2026-12-06 23:42:07  INFO    BUY   ANET    $196.05  — Networking momentum (+23.2%) above EMA50, RSI 55 leaves room to run.
+2026-12-06 23:42:07  INFO    BUY   CRWD    $267.31  — Software strength (+23.1%) with solid EMA50 distance and RSI 63.
+2026-12-06 23:42:07  INFO    BUY   TSLA    $410.65  — Strong 20-day trend (+19.5%) above EMA50, RSI 57 supports continuation.
+2026-12-06 23:42:07  INFO    BUY   CHTR    $150.29  — Positive momentum (+19.4%) and EMA50 distance, RSI 64 within range.
+2026-12-06 23:42:07  INFO    BUY   MPWR    $1339.74  — Semis momentum (+18.4%) above EMA50 with RSI 52, not overbought.
+2026-12-06 23:42:07  INFO    BUY   CDW     $183.99  — Steady 20-day gain (+16.6%) with strong EMA50 distance and RSI 63.
+2026-12-06 23:42:07  INFO    BUY   CRL     $363.49  — Momentum (+16.1%) above EMA50, RSI 62 within buy criteria.
+2026-12-06 23:42:07  INFO    SELL  NVDA    $138.81  — Deep negative momentum (-23.4%), far below EMA50, and weak RSI 35.
+2026-12-06 23:42:07  INFO    SELL  MSFT    $450.00  — 20-day downtrend (-15.9%), EMA50 distance -10.9%, RSI 27 oversold.
+2026-12-06 23:42:07  INFO    SELL  ORCL    $97.52  — Negative momentum (-15.3%), well below EMA50, RSI 35 weak.
+2026-12-06 23:42:07  INFO    SELL  CRM     $180.23  — Sharp decline (-19.0%), EMA50 distance -15.1%, RSI 30.
+2026-12-06 23:42:07  INFO    SELL  NOW     $84.46  — Weak 20-day momentum (-17.5%), far below EMA50, RSI 25.
+2026-12-06 23:42:07  INFO    SELL  INTU    $276.65  — Downtrend (-22.0%), EMA50 distance -10.7%, RSI 36.
+2026-12-06 23:42:07  INFO    SELL  FMC     $4.10  — Extreme weakness (-32.5%), far below EMA50, RSI 34.
+2026-12-06 23:42:07  INFO    SELL  CTVA    $8.17  — Deep negative momentum (-31.7%), EMA50 distance -21.2%, RSI 30.
+2026-12-06 23:42:07  INFO    SELL  PARA    $2.96  — Collapsing trend (-82.0%), far below EMA50, RSI 25.
+2026-12-06 23:42:07  INFO    SELL  WHR     $24.37  — Negative momentum (-22.7%), EMA50 distance -17.2%, RSI 37.
+2026-12-06 23:42:07  INFO  Signal gespeichert → forward_signals.json (gesamt: 24 Einträge)
+2026-12-06 23:42:07  INFO  Wende Signal vom 2026-12-06 auf portfolio_state.json an …
+2026-12-06 23:42:07  INFO    SKIP BUY AKAM: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY GNRC: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY PWR: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY FFIV: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY BIIB: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY NRG: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY ANET: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY CRWD: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY TSLA: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY CHTR: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY MPWR: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY CDW: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO    SKIP BUY CRL: nicht genug Cash ($1,232 verfügbar)
+2026-12-06 23:42:07  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
+2026-12-06 23:42:07  INFO  Fertig.
+
