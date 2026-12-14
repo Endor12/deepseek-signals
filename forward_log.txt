@@ -2210,3 +2210,111 @@
 2026-12-06 23:42:07  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
 2026-12-06 23:42:07  INFO  Fertig.
 
+2026-12-14 07:13:36  INFO  ============================================================
+2026-12-14 07:13:36  INFO  Forward Signal Logger  |  Modell: deepseek-v4-flash
+2026-12-14 07:13:36  INFO  ============================================================
+2026-12-14 07:13:37  INFO  API-Key aus Umgebungsvariable DEEPSEEK_API_KEY geladen.
+2026-12-14 07:13:37  INFO  Lade Kursdaten für 487 Ticker (Periode: 4mo) …
+2026-12-14 07:13:45  INFO    Chunk 1/20 → 24 valide Aktien bisher
+2026-12-14 07:13:54  INFO    Chunk 2/20 → 48 valide Aktien bisher
+2026-12-14 07:13:57  ERROR  $BK: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:13:57  ERROR  
+1 Failed download:
+2026-12-14 07:13:57  ERROR  ['BK']: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:14:02  INFO    Chunk 3/20 → 72 valide Aktien bisher
+2026-12-14 07:14:10  INFO    Chunk 4/20 → 97 valide Aktien bisher
+2026-12-14 07:14:16  ERROR  $CTRA: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:14:16  ERROR  
+1 Failed download:
+2026-12-14 07:14:16  ERROR  ['CTRA']: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:14:19  INFO    Chunk 5/20 → 121 valide Aktien bisher
+2026-12-14 07:14:26  ERROR  $EA: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:14:26  ERROR  
+1 Failed download:
+2026-12-14 07:14:26  ERROR  ['EA']: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:14:27  INFO    Chunk 6/20 → 145 valide Aktien bisher
+2026-12-14 07:14:36  INFO    Chunk 7/20 → 169 valide Aktien bisher
+2026-12-14 07:14:44  INFO    Chunk 8/20 → 194 valide Aktien bisher
+2026-12-14 07:14:51  ERROR  $HOLX: No data found, symbol may be delisted
+2026-12-14 07:14:51  ERROR  
+1 Failed download:
+2026-12-14 07:14:51  ERROR  ['HOLX']: No data found, symbol may be delisted
+2026-12-14 07:14:53  INFO    Chunk 9/20 → 218 valide Aktien bisher
+2026-12-14 07:15:02  INFO    Chunk 10/20 → 243 valide Aktien bisher
+2026-12-14 07:15:10  INFO    Chunk 11/20 → 267 valide Aktien bisher
+2026-12-14 07:15:19  INFO    Chunk 12/20 → 292 valide Aktien bisher
+2026-12-14 07:15:27  INFO    Chunk 13/20 → 317 valide Aktien bisher
+2026-12-14 07:15:36  INFO    Chunk 14/20 → 342 valide Aktien bisher
+2026-12-14 07:15:44  INFO    Chunk 15/20 → 367 valide Aktien bisher
+2026-12-14 07:15:51  INFO    Chunk 16/20 → 392 valide Aktien bisher
+2026-12-14 07:15:57  INFO    Chunk 17/20 → 416 valide Aktien bisher
+2026-12-14 07:16:04  INFO    Chunk 18/20 → 441 valide Aktien bisher
+2026-12-14 07:16:10  INFO    Chunk 19/20 → 465 valide Aktien bisher
+2026-12-14 07:16:12  ERROR  $JNPR: No data found, symbol may be delisted
+2026-12-14 07:16:12  ERROR  
+1 Failed download:
+2026-12-14 07:16:12  ERROR  ['JNPR']: No data found, symbol may be delisted
+2026-12-14 07:16:13  ERROR  $HES: No data found, symbol may be delisted
+2026-12-14 07:16:13  ERROR  
+1 Failed download:
+2026-12-14 07:16:13  ERROR  ['HES']: No data found, symbol may be delisted
+2026-12-14 07:16:13  ERROR  $WBA: No data found, symbol may be delisted
+2026-12-14 07:16:13  ERROR  
+1 Failed download:
+2026-12-14 07:16:13  ERROR  ['WBA']: No data found, symbol may be delisted
+2026-12-14 07:16:14  ERROR  $K: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:16:14  ERROR  
+1 Failed download:
+2026-12-14 07:16:14  ERROR  ['K']: possibly delisted; no price data found  (period=4mo)
+2026-12-14 07:16:15  ERROR  $DAY: No data found, symbol may be delisted
+2026-12-14 07:16:15  ERROR  
+1 Failed download:
+2026-12-14 07:16:15  ERROR  ['DAY']: No data found, symbol may be delisted
+2026-12-14 07:16:15  INFO    Chunk 20/20 → 471 valide Aktien bisher
+2026-12-14 07:16:15  INFO  Kursdaten vollständig: 471 Aktien valide.
+2026-12-14 07:16:15  INFO  Snapshot: 471 Aktien | SPY: $705.29
+2026-12-14 07:16:15  INFO  API-Call → deepseek-v4-flash …
+2026-12-14 07:16:15  INFO  HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-12-14 07:16:24  INFO  Signale: 25 Aktionen | Konfidenz: 72% | Momentum remains concentrated in software/security, defense and select media names while semis, legacy software and cons
+2026-12-14 07:16:24  INFO    BUY   META    $687.34  — +10.2% 20d with +9.8% 5d acceleration, 7.1% above EMA50, RSI 63 — clean momentum
+2026-12-14 07:16:24  INFO    BUY   CSCO    $117.58  — +15.3% 20d / +7.4% 5d, 11% above EMA50, RSI 66 — steady trend leadership in netw
+2026-12-14 07:16:24  INFO    BUY   AXON    $394.08  — +28.3% 20d and +7.3% 5d, RSI 58 while only 2% above EMA50 — fresh breakout with 
+2026-12-14 07:16:24  INFO    BUY   TDG     $1285.67  — +6.9% 20d, +5.7% 5d, 8.6% above EMA50, RSI 66 — consistent uptrend, low volatili
+2026-12-14 07:16:24  INFO    BUY   PANW    $439.82  — Top 20d gainer at +36.3%, 14.3% above EMA50, RSI 62; 5d dip of -5.7% offers pull
+2026-12-14 07:16:24  INFO    BUY   FTNT    $173.11  — +33.6% 20d, 12% above EMA50, RSI 62 — peer-confirmed software security strength
+2026-12-14 07:16:24  INFO    BUY   BIIB    $301.84  — +20.5% 20d, 16.8% above EMA50, RSI 69 — strong trend, consolidating 5d (+0.1%)
+2026-12-14 07:16:24  INFO    BUY   IBM     $275.30  — +12.5% 20d, 10.8% above EMA50, RSI 64 — low-beta momentum anchor
+2026-12-14 07:16:24  INFO    BUY   DIS     $131.70  — +11.4% 20d, 9.9% above EMA50, RSI 69 — trend intact, upper-but-valid RSI band
+2026-12-14 07:16:24  INFO    BUY   CMCSA   $26.38  — +6.4% 20d with +7.9% 5d thrust, 7.2% above EMA50, RSI 60 — early-stage momentum
+2026-12-14 07:16:24  INFO    BUY   REGN    $1041.10  — +9.6% 20d, 12.6% above EMA50, RSI 68 — biotech leadership, all entry filters met
+2026-12-14 07:16:24  INFO    BUY   CHTR    $175.76  — +32.5% 20d and 26.2% above EMA50 on volume; RSI 71 is the top of the allowed ban
+2026-12-14 07:16:24  INFO    SELL  NVDA    $127.53  — -23.1% 20d, -26.4% EMA50dist, RSI 33 — all three exit triggers breached
+2026-12-14 07:16:24  INFO    SELL  AMD     $420.28  — -28.2% 20d, -13.7% below EMA50, RSI 43 — downtrend intact, no entry basis
+2026-12-14 07:16:24  INFO    SELL  DELL    $300.80  — -19.0% 20d, -22.6% EMA50dist, volume 123% — distribution phase
+2026-12-14 07:16:24  INFO    SELL  CRM     $164.55  — -24.4% 20d, RSI 24 — deep oversold downtrend, avoid or exit
+2026-12-14 07:16:24  INFO    SELL  NOW     $75.55  — -24.9% 20d, -28.5% below EMA50, RSI 22 — weakest software trend
+2026-12-14 07:16:24  INFO    SELL  LRCX    $182.15  — -22.0% 20d, -20.4% EMA50dist — semis equipment breakdown
+2026-12-14 07:16:24  INFO    SELL  SMCI    $21.58  — -20.0% 20d, -25.0% below EMA50 — high-volatility decline, exit signal
+2026-12-14 07:16:24  INFO    SELL  PARA    $2.09  — -79.3% 20d, -99.2% EMA50dist — structural collapse, unconditional exit
+2026-12-14 07:16:24  INFO    SELL  XYL     $96.09  — EMA50dist -3.4% breaches exit threshold despite positive 20d — trend has broken
+2026-12-14 07:16:24  INFO    SELL  SYY     $78.15  — EMA50dist -2.5% and 5d -6.3% — momentum rolling over into exit territory
+2026-12-14 07:16:24  INFO    HOLD  PLTR    $179.83  — +4.8% 20d is just below the +5% entry gate; 1.6% above EMA50 — wait for confirma
+2026-12-14 07:16:24  INFO    HOLD  GNRC    $205.56  — +6.6% 20d but EMA50dist -0.2% and 5d -9.7% — fails entry, not yet an exit
+2026-12-14 07:16:24  INFO    HOLD  HWM     $234.27  — Exactly +5.0% 20d — on the entry boundary; monitor for a push above threshold
+2026-12-14 07:16:24  INFO  Signal gespeichert → forward_signals.json (gesamt: 25 Einträge)
+2026-12-14 07:16:24  INFO  Wende Signal vom 2026-12-14 auf portfolio_state.json an …
+2026-12-14 07:16:24  INFO    SKIP BUY META: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY CSCO: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY AXON: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY TDG: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY PANW: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY FTNT: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY BIIB: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY IBM: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY DIS: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY CMCSA: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY REGN: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO    SKIP BUY CHTR: nicht genug Cash ($1,232 verfügbar)
+2026-12-14 07:16:24  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
+2026-12-14 07:16:24  INFO  Fertig.
+

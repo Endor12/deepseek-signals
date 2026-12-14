@@ -2901,6 +2901,217 @@
         "PARA": 2.96,
         "WHR": 24.37
       }
+    },
+    {
+      "date": "2026-12-14",
+      "generated_at_utc": "2026-12-14 07:13 UTC",
+      "spy_price": 705.2899780273438,
+      "universe_size": 471,
+      "model": "deepseek-v4-flash",
+      "confidence": 72,
+      "overall_rationale": "Momentum remains concentrated in software/security, defense and select media names while semis, legacy software and consumer-discretionary laggards continue to break down — stay long the strong, avoid the weak.",
+      "cash_reserve": 20,
+      "actions": [
+        {
+          "ticker": "META",
+          "action": "BUY",
+          "position_size_percent": 10,
+          "rationale": "+10.2% 20d with +9.8% 5d acceleration, 7.1% above EMA50, RSI 63 — clean momentum with room to run",
+          "price": 687.34
+        },
+        {
+          "ticker": "CSCO",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "+15.3% 20d / +7.4% 5d, 11% above EMA50, RSI 66 — steady trend leadership in networking",
+          "price": 117.58
+        },
+        {
+          "ticker": "AXON",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "+28.3% 20d and +7.3% 5d, RSI 58 while only 2% above EMA50 — fresh breakout with unextended RSI",
+          "price": 394.08
+        },
+        {
+          "ticker": "TDG",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "+6.9% 20d, +5.7% 5d, 8.6% above EMA50, RSI 66 — consistent uptrend, low volatility profile",
+          "price": 1285.67
+        },
+        {
+          "ticker": "PANW",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "Top 20d gainer at +36.3%, 14.3% above EMA50, RSI 62; 5d dip of -5.7% offers pullback entry rather than breakdown",
+          "price": 439.82
+        },
+        {
+          "ticker": "FTNT",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "+33.6% 20d, 12% above EMA50, RSI 62 — peer-confirmed software security strength",
+          "price": 173.11
+        },
+        {
+          "ticker": "BIIB",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+20.5% 20d, 16.8% above EMA50, RSI 69 — strong trend, consolidating 5d (+0.1%)",
+          "price": 301.84
+        },
+        {
+          "ticker": "IBM",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+12.5% 20d, 10.8% above EMA50, RSI 64 — low-beta momentum anchor",
+          "price": 275.3
+        },
+        {
+          "ticker": "DIS",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "+11.4% 20d, 9.9% above EMA50, RSI 69 — trend intact, upper-but-valid RSI band",
+          "price": 131.7
+        },
+        {
+          "ticker": "CMCSA",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "+6.4% 20d with +7.9% 5d thrust, 7.2% above EMA50, RSI 60 — early-stage momentum",
+          "price": 26.38
+        },
+        {
+          "ticker": "REGN",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "+9.6% 20d, 12.6% above EMA50, RSI 68 — biotech leadership, all entry filters met",
+          "price": 1041.1
+        },
+        {
+          "ticker": "CHTR",
+          "action": "BUY",
+          "position_size_percent": 5,
+          "rationale": "+32.5% 20d and 26.2% above EMA50 on volume; RSI 71 is the top of the allowed band, so sizing is trimmed",
+          "price": 175.76
+        },
+        {
+          "ticker": "NVDA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-23.1% 20d, -26.4% EMA50dist, RSI 33 — all three exit triggers breached",
+          "price": 127.53
+        },
+        {
+          "ticker": "AMD",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-28.2% 20d, -13.7% below EMA50, RSI 43 — downtrend intact, no entry basis",
+          "price": 420.28
+        },
+        {
+          "ticker": "DELL",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-19.0% 20d, -22.6% EMA50dist, volume 123% — distribution phase",
+          "price": 300.8
+        },
+        {
+          "ticker": "CRM",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-24.4% 20d, RSI 24 — deep oversold downtrend, avoid or exit",
+          "price": 164.55
+        },
+        {
+          "ticker": "NOW",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-24.9% 20d, -28.5% below EMA50, RSI 22 — weakest software trend",
+          "price": 75.55
+        },
+        {
+          "ticker": "LRCX",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-22.0% 20d, -20.4% EMA50dist — semis equipment breakdown",
+          "price": 182.15
+        },
+        {
+          "ticker": "SMCI",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-20.0% 20d, -25.0% below EMA50 — high-volatility decline, exit signal",
+          "price": 21.58
+        },
+        {
+          "ticker": "PARA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-79.3% 20d, -99.2% EMA50dist — structural collapse, unconditional exit",
+          "price": 2.09
+        },
+        {
+          "ticker": "XYL",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "EMA50dist -3.4% breaches exit threshold despite positive 20d — trend has broken",
+          "price": 96.09
+        },
+        {
+          "ticker": "SYY",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "EMA50dist -2.5% and 5d -6.3% — momentum rolling over into exit territory",
+          "price": 78.15
+        },
+        {
+          "ticker": "PLTR",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "+4.8% 20d is just below the +5% entry gate; 1.6% above EMA50 — wait for confirmation",
+          "price": 179.83
+        },
+        {
+          "ticker": "GNRC",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "+6.6% 20d but EMA50dist -0.2% and 5d -9.7% — fails entry, not yet an exit",
+          "price": 205.56
+        },
+        {
+          "ticker": "HWM",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "Exactly +5.0% 20d — on the entry boundary; monitor for a push above threshold",
+          "price": 234.27
+        }
+      ],
+      "prices_snapshot": {
+        "META": 687.34,
+        "CSCO": 117.58,
+        "AXON": 394.08,
+        "TDG": 1285.67,
+        "PANW": 439.82,
+        "FTNT": 173.11,
+        "BIIB": 301.84,
+        "IBM": 275.3,
+        "DIS": 131.7,
+        "CMCSA": 26.38,
+        "REGN": 1041.1,
+        "CHTR": 175.76,
+        "NVDA": 127.53,
+        "AMD": 420.28,
+        "DELL": 300.8,
+        "CRM": 164.55,
+        "NOW": 75.55,
+        "LRCX": 182.15,
+        "SMCI": 21.58,
+        "PARA": 2.09,
+        "XYL": 96.09,
+        "SYY": 78.15
+      }
     }
   ]
 }
