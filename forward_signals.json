@@ -3112,6 +3112,162 @@
         "XYL": 96.09,
         "SYY": 78.15
       }
+    },
+    {
+      "date": "2026-12-20",
+      "generated_at_utc": "2026-12-20 20:48 UTC",
+      "spy_price": 727.3900146484375,
+      "universe_size": 471,
+      "model": "deepseek-v4-flash",
+      "confidence": 76,
+      "overall_rationale": "Momentum leadership is concentrated in security software, networking, and semis while weak consumer/retail and legacy software names remain in clear downtrends.",
+      "cash_reserve": 20,
+      "actions": [
+        {
+          "ticker": "FTNT",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strongest 20d momentum (+44.4%), above EMA50, RSI 68 still within buy range.",
+          "price": 189.82
+        },
+        {
+          "ticker": "AXON",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "High momentum (+43.6%) with positive EMA50 distance and RSI 69.",
+          "price": 440.81
+        },
+        {
+          "ticker": "PANW",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strong trend (+34.8% 20d), above EMA50, RSI 70 not overbought.",
+          "price": 487.45
+        },
+        {
+          "ticker": "PLTR",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Robust 20d gain (+32.9%), positive EMA50 distance, RSI 68.",
+          "price": 204.26
+        },
+        {
+          "ticker": "JBL",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "High momentum (+27.0%) and EMA50 support, RSI 71 acceptable.",
+          "price": 312.96
+        },
+        {
+          "ticker": "ANET",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Momentum leader (+19.3% 20d) above EMA50 with RSI 68.",
+          "price": 226.2
+        },
+        {
+          "ticker": "AVGO",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strong 20d momentum (+12.8%), above EMA50, RSI 68.",
+          "price": 391.05
+        },
+        {
+          "ticker": "META",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Solid 20d gain (+19.6%), positive EMA50 distance, RSI 65.",
+          "price": 712.46
+        },
+        {
+          "ticker": "WDC",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "Strong momentum (+23.1%) with positive EMA50 distance and RSI 60.",
+          "price": 365.1
+        },
+        {
+          "ticker": "BIIB",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "20d momentum +20.9%, above EMA50, RSI 64.",
+          "price": 298.74
+        },
+        {
+          "ticker": "FFIV",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "Strong trend but RSI 73 is overbought; wait for pullback.",
+          "price": 453.9
+        },
+        {
+          "ticker": "CSCO",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "Momentum strong but RSI 76 overbought; avoid chasing.",
+          "price": 130.97
+        },
+        {
+          "ticker": "PARA",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Deep negative momentum (-38.9% 20d), far below EMA50, RSI 25.",
+          "price": 2.26
+        },
+        {
+          "ticker": "LEN",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Exit criteria hit: -19.9% 20d, EMA50 -19.4%, RSI 24.",
+          "price": 64.02
+        },
+        {
+          "ticker": "HRL",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Negative 20d momentum (-20.6%), below EMA50, RSI 30.",
+          "price": 18.31
+        },
+        {
+          "ticker": "LYB",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Weak momentum (-18.3%), EMA50 -16.4%, RSI 29.",
+          "price": 46.99
+        },
+        {
+          "ticker": "CRM",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Negative 20d trend (-13.8%), far below EMA50, RSI 24.",
+          "price": 157.66
+        },
+        {
+          "ticker": "NOW",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "Exit criteria hit: -10.6% 20d, EMA50 -21.1%, RSI 33.",
+          "price": 79.49
+        }
+      ],
+      "prices_snapshot": {
+        "FTNT": 189.82,
+        "AXON": 440.81,
+        "PANW": 487.45,
+        "PLTR": 204.26,
+        "JBL": 312.96,
+        "ANET": 226.2,
+        "AVGO": 391.05,
+        "META": 712.46,
+        "WDC": 365.1,
+        "BIIB": 298.74,
+        "PARA": 2.26,
+        "LEN": 64.02,
+        "HRL": 18.31,
+        "LYB": 46.99,
+        "CRM": 157.66,
+        "NOW": 79.49
+      }
     }
   ]
 }
