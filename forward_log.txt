@@ -2425,3 +2425,117 @@
 2026-12-20 20:51:33  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
 2026-12-20 20:51:33  INFO  Fertig.
 
+2026-12-27 21:37:02  INFO  ============================================================
+2026-12-27 21:37:02  INFO  Forward Signal Logger  |  Modell: deepseek-v4-flash
+2026-12-27 21:37:02  INFO  ============================================================
+2026-12-27 21:37:03  INFO  API-Key aus Umgebungsvariable DEEPSEEK_API_KEY geladen.
+2026-12-27 21:37:03  INFO  Lade Kursdaten für 487 Ticker (Periode: 4mo) …
+2026-12-27 21:37:08  INFO    Chunk 1/20 → 24 valide Aktien bisher
+2026-12-27 21:37:12  ERROR  $AVB: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:12  ERROR  
+1 Failed download:
+2026-12-27 21:37:12  ERROR  ['AVB']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:13  INFO    Chunk 2/20 → 48 valide Aktien bisher
+2026-12-27 21:37:16  ERROR  $BK: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:16  ERROR  
+1 Failed download:
+2026-12-27 21:37:16  ERROR  ['BK']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:18  INFO    Chunk 3/20 → 72 valide Aktien bisher
+2026-12-27 21:37:23  INFO    Chunk 4/20 → 97 valide Aktien bisher
+2026-12-27 21:37:27  ERROR  $CTRA: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:27  ERROR  
+1 Failed download:
+2026-12-27 21:37:27  ERROR  ['CTRA']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:29  INFO    Chunk 5/20 → 121 valide Aktien bisher
+2026-12-27 21:37:33  ERROR  $EA: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:33  ERROR  
+1 Failed download:
+2026-12-27 21:37:33  ERROR  ['EA']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:34  INFO    Chunk 6/20 → 145 valide Aktien bisher
+2026-12-27 21:37:36  ERROR  $EQR: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:36  ERROR  
+1 Failed download:
+2026-12-27 21:37:36  ERROR  ['EQR']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:37:39  INFO    Chunk 7/20 → 169 valide Aktien bisher
+2026-12-27 21:37:44  INFO    Chunk 8/20 → 194 valide Aktien bisher
+2026-12-27 21:37:48  ERROR  $HOLX: No data found, symbol may be delisted
+2026-12-27 21:37:48  ERROR  
+1 Failed download:
+2026-12-27 21:37:48  ERROR  ['HOLX']: No data found, symbol may be delisted
+2026-12-27 21:37:49  INFO    Chunk 9/20 → 218 valide Aktien bisher
+2026-12-27 21:37:55  INFO    Chunk 10/20 → 243 valide Aktien bisher
+2026-12-27 21:38:01  INFO    Chunk 11/20 → 267 valide Aktien bisher
+2026-12-27 21:38:06  INFO    Chunk 12/20 → 292 valide Aktien bisher
+2026-12-27 21:38:11  INFO    Chunk 13/20 → 317 valide Aktien bisher
+2026-12-27 21:38:17  INFO    Chunk 14/20 → 342 valide Aktien bisher
+2026-12-27 21:38:24  INFO    Chunk 15/20 → 367 valide Aktien bisher
+2026-12-27 21:38:30  INFO    Chunk 16/20 → 392 valide Aktien bisher
+2026-12-27 21:38:36  INFO    Chunk 17/20 → 416 valide Aktien bisher
+2026-12-27 21:38:42  INFO    Chunk 18/20 → 441 valide Aktien bisher
+2026-12-27 21:38:48  INFO    Chunk 19/20 → 465 valide Aktien bisher
+2026-12-27 21:38:49  ERROR  $JNPR: No data found, symbol may be delisted
+2026-12-27 21:38:49  ERROR  
+1 Failed download:
+2026-12-27 21:38:49  ERROR  ['JNPR']: No data found, symbol may be delisted
+2026-12-27 21:38:50  ERROR  $HES: No data found, symbol may be delisted
+2026-12-27 21:38:50  ERROR  
+1 Failed download:
+2026-12-27 21:38:50  ERROR  ['HES']: No data found, symbol may be delisted
+2026-12-27 21:38:50  ERROR  $WBA: No data found, symbol may be delisted
+2026-12-27 21:38:50  ERROR  
+1 Failed download:
+2026-12-27 21:38:50  ERROR  ['WBA']: No data found, symbol may be delisted
+2026-12-27 21:38:50  ERROR  $K: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:38:50  ERROR  
+1 Failed download:
+2026-12-27 21:38:50  ERROR  ['K']: possibly delisted; no price data found  (period=4mo)
+2026-12-27 21:38:51  ERROR  $DAY: No data found, symbol may be delisted
+2026-12-27 21:38:51  ERROR  
+1 Failed download:
+2026-12-27 21:38:51  ERROR  ['DAY']: No data found, symbol may be delisted
+2026-12-27 21:38:51  INFO    Chunk 20/20 → 471 valide Aktien bisher
+2026-12-27 21:38:51  INFO  Kursdaten vollständig: 471 Aktien valide.
+2026-12-27 21:38:51  INFO  Snapshot: 471 Aktien | SPY: $740.23
+2026-12-27 21:38:51  INFO  API-Call → deepseek-v4-flash …
+2026-12-27 21:38:51  INFO  HTTP Request: POST https://api.deepseek.com/chat/completions "HTTP/1.1 200 OK"
+2026-12-27 21:38:59  INFO  Signale: 23 Aktionen | Konfidenz: 72% | Momentum is concentrated in networking, select semis, and software infrastructure names while homebuilders, legacy softw
+2026-12-27 21:38:59  INFO    BUY   ANET    $234.54  — +43% 20d momentum, 18.8% above EMA50, RSI 69 — clean trend continuation setup
+2026-12-27 21:38:59  INFO    BUY   AVGO    $398.38  — +32.7% 20d, well above EMA50, RSI 66 leaves room before overbought
+2026-12-27 21:38:59  INFO    BUY   PLTR    $208.16  — +27.2% 20d, +13.7% EMA50 dist, RSI 69, steady volume support
+2026-12-27 21:38:59  INFO    BUY   META    $736.89  — +20.9% 20d with 11.5% EMA50 cushion, RSI 69, low-vol quality leader
+2026-12-27 21:38:59  INFO    BUY   FFIV    $450.10  — +42% 20d, +14.7% above EMA50, RSI 70 — networking leadership
+2026-12-27 21:38:59  INFO    BUY   AKAM    $118.59  — +33.8% 20d, +15.3% EMA50 dist, RSI 69, holds comfortably in buy zone
+2026-12-27 21:38:59  INFO    BUY   AXON    $440.53  — +28.4% 20d, +10.9% EMA50 dist, RSI 65, consistent 5d follow-through
+2026-12-27 21:38:59  INFO    BUY   JBL     $300.94  — +31.9% 20d, +11.7% above EMA50, RSI 64 — strong trend, watch volume spike
+2026-12-27 21:38:59  INFO    BUY   CHTR    $184.47  — +25.3% 20d, +22.3% EMA50 dist, RSI 69, accelerating 5d gains
+2026-12-27 21:38:59  INFO    BUY   NTAP    $206.18  — +25.0% 20d, +10.6% EMA50 dist, RSI 65, storage group strength
+2026-12-27 21:38:59  INFO    BUY   CRWD    $259.64  — +24.1% 20d, +8.2% EMA50 dist, RSI 59 — least extended software leader
+2026-12-27 21:38:59  INFO    BUY   VST     $148.74  — +22.8% 20d, +9.7% EMA50 dist, RSI 65, power/utility momentum intact
+2026-12-27 21:38:59  INFO    HOLD  FTNT    $202.14  — Strong +49.8% 20d but RSI 73 is overbought — wait for pullback entry
+2026-12-27 21:38:59  INFO    HOLD  CSCO    $133.23  — RSI 77 overbought despite +41.4% 20d — avoid chasing extension
+2026-12-27 21:38:59  INFO    HOLD  PANW    $500.95  — RSI 72 at upper limit, +40.7% 20d — monitor for consolidation entry
+2026-12-27 21:38:59  INFO    SELL  CRM     $156.67  — -20.3% 20d, -17.9% EMA50 dist, RSI 27 — full exit criteria triggered
+2026-12-27 21:38:59  INFO    SELL  ANSS    $7.68  — -52.2% 20d, -37.4% EMA50 dist, RSI 22 — severe downtrend, avoid
+2026-12-27 21:38:59  INFO    SELL  LEN     $63.16  — -27.2% 20d, -18.0% EMA50 dist, RSI 25 — homebuilder breakdown
+2026-12-27 21:38:59  INFO    SELL  NVR     $4857.21  — -19.3% 20d, -12.7% EMA50 dist, RSI 31 — exit signal triggered
+2026-12-27 21:38:59  INFO    SELL  WHR     $21.15  — -22.1% 20d, -18.5% EMA50 dist, RSI 36 — persistent weakness
+2026-12-27 21:38:59  INFO    SELL  NOW     $80.26  — -12.9% 20d, -17.7% EMA50 dist, RSI 37 — negative momentum, cut
+2026-12-27 21:38:59  INFO    SELL  ADSK    $218.67  — -11.4% 20d, -7.6% EMA50 dist, RSI 38 — meets exit conditions
+2026-12-27 21:38:59  INFO    SELL  EBAY    $98.54  — -14.5% 20d, -9.7% EMA50 dist, RSI 35 — exit threshold hit
+2026-12-27 21:38:59  INFO  Signal gespeichert → forward_signals.json (gesamt: 27 Einträge)
+2026-12-27 21:38:59  INFO  Wende Signal vom 2026-12-27 auf portfolio_state.json an …
+2026-12-27 21:38:59  INFO    SKIP BUY ANET: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY AVGO: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY PLTR: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY META: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY FFIV: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY AKAM: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY AXON: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY JBL: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY CHTR: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY NTAP: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY CRWD: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO    SKIP BUY VST: nicht genug Cash ($1,232 verfügbar)
+2026-12-27 21:38:59  INFO  Portfolio aktualisiert -> Cash $1,232 | 7 offene Position(en) | 2 geschlossene Trades gesamt
+2026-12-27 21:38:59  INFO  Fertig.
+

@@ -3268,6 +3268,201 @@
         "CRM": 157.66,
         "NOW": 79.49
       }
+    },
+    {
+      "date": "2026-12-27",
+      "generated_at_utc": "2026-12-27 21:37 UTC",
+      "spy_price": 740.22998046875,
+      "universe_size": 471,
+      "model": "deepseek-v4-flash",
+      "confidence": 72,
+      "overall_rationale": "Momentum is concentrated in networking, select semis, and software infrastructure names while homebuilders, legacy software, and consumer staples remain in confirmed downtrends, warranting a focused long book with a modest cash buffer.",
+      "cash_reserve": 15,
+      "actions": [
+        {
+          "ticker": "ANET",
+          "action": "BUY",
+          "position_size_percent": 9,
+          "rationale": "+43% 20d momentum, 18.8% above EMA50, RSI 69 — clean trend continuation setup",
+          "price": 234.54
+        },
+        {
+          "ticker": "AVGO",
+          "action": "BUY",
+          "position_size_percent": 9,
+          "rationale": "+32.7% 20d, well above EMA50, RSI 66 leaves room before overbought",
+          "price": 398.38
+        },
+        {
+          "ticker": "PLTR",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "+27.2% 20d, +13.7% EMA50 dist, RSI 69, steady volume support",
+          "price": 208.16
+        },
+        {
+          "ticker": "META",
+          "action": "BUY",
+          "position_size_percent": 8,
+          "rationale": "+20.9% 20d with 11.5% EMA50 cushion, RSI 69, low-vol quality leader",
+          "price": 736.89
+        },
+        {
+          "ticker": "FFIV",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "+42% 20d, +14.7% above EMA50, RSI 70 — networking leadership",
+          "price": 450.1
+        },
+        {
+          "ticker": "AKAM",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "+33.8% 20d, +15.3% EMA50 dist, RSI 69, holds comfortably in buy zone",
+          "price": 118.59
+        },
+        {
+          "ticker": "AXON",
+          "action": "BUY",
+          "position_size_percent": 7,
+          "rationale": "+28.4% 20d, +10.9% EMA50 dist, RSI 65, consistent 5d follow-through",
+          "price": 440.53
+        },
+        {
+          "ticker": "JBL",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+31.9% 20d, +11.7% above EMA50, RSI 64 — strong trend, watch volume spike",
+          "price": 300.94
+        },
+        {
+          "ticker": "CHTR",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+25.3% 20d, +22.3% EMA50 dist, RSI 69, accelerating 5d gains",
+          "price": 184.47
+        },
+        {
+          "ticker": "NTAP",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+25.0% 20d, +10.6% EMA50 dist, RSI 65, storage group strength",
+          "price": 206.18
+        },
+        {
+          "ticker": "CRWD",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+24.1% 20d, +8.2% EMA50 dist, RSI 59 — least extended software leader",
+          "price": 259.64
+        },
+        {
+          "ticker": "VST",
+          "action": "BUY",
+          "position_size_percent": 6,
+          "rationale": "+22.8% 20d, +9.7% EMA50 dist, RSI 65, power/utility momentum intact",
+          "price": 148.74
+        },
+        {
+          "ticker": "FTNT",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "Strong +49.8% 20d but RSI 73 is overbought — wait for pullback entry",
+          "price": 202.14
+        },
+        {
+          "ticker": "CSCO",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "RSI 77 overbought despite +41.4% 20d — avoid chasing extension",
+          "price": 133.23
+        },
+        {
+          "ticker": "PANW",
+          "action": "HOLD",
+          "position_size_percent": 0,
+          "rationale": "RSI 72 at upper limit, +40.7% 20d — monitor for consolidation entry",
+          "price": 500.95
+        },
+        {
+          "ticker": "CRM",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-20.3% 20d, -17.9% EMA50 dist, RSI 27 — full exit criteria triggered",
+          "price": 156.67
+        },
+        {
+          "ticker": "ANSS",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-52.2% 20d, -37.4% EMA50 dist, RSI 22 — severe downtrend, avoid",
+          "price": 7.68
+        },
+        {
+          "ticker": "LEN",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-27.2% 20d, -18.0% EMA50 dist, RSI 25 — homebuilder breakdown",
+          "price": 63.16
+        },
+        {
+          "ticker": "NVR",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-19.3% 20d, -12.7% EMA50 dist, RSI 31 — exit signal triggered",
+          "price": 4857.21
+        },
+        {
+          "ticker": "WHR",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-22.1% 20d, -18.5% EMA50 dist, RSI 36 — persistent weakness",
+          "price": 21.15
+        },
+        {
+          "ticker": "NOW",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-12.9% 20d, -17.7% EMA50 dist, RSI 37 — negative momentum, cut",
+          "price": 80.26
+        },
+        {
+          "ticker": "ADSK",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-11.4% 20d, -7.6% EMA50 dist, RSI 38 — meets exit conditions",
+          "price": 218.67
+        },
+        {
+          "ticker": "EBAY",
+          "action": "SELL",
+          "position_size_percent": 0,
+          "rationale": "-14.5% 20d, -9.7% EMA50 dist, RSI 35 — exit threshold hit",
+          "price": 98.54
+        }
+      ],
+      "prices_snapshot": {
+        "ANET": 234.54,
+        "AVGO": 398.38,
+        "PLTR": 208.16,
+        "META": 736.89,
+        "FFIV": 450.1,
+        "AKAM": 118.59,
+        "AXON": 440.53,
+        "JBL": 300.94,
+        "CHTR": 184.47,
+        "NTAP": 206.18,
+        "CRWD": 259.64,
+        "VST": 148.74,
+        "CRM": 156.67,
+        "ANSS": 7.68,
+        "LEN": 63.16,
+        "NVR": 4857.21,
+        "WHR": 21.15,
+        "NOW": 80.26,
+        "ADSK": 218.67,
+        "EBAY": 98.54
+      }
     }
   ]
 }
