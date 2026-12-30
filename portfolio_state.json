@@ -758,6 +758,11 @@
       "date": "2026-12-29",
       "portfolio_value": 92277.76,
       "spy_value": 98833.14
+    },
+    {
+      "date": "2026-12-30",
+      "portfolio_value": 92277.76,
+      "spy_value": 98833.14
     }
   ],
   "last_prices": {
@@ -924,5 +929,5 @@
     "NVR": 4857.21,
     "EBAY": 98.54
   },
-  "last_prices_date": "2026-12-29"
+  "last_prices_date": "2026-12-30"
 }
